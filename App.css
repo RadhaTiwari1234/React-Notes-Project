@@ -1,0 +1,145 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6fb;
+  color: #252b42;
+}
+
+.app {
+  min-height: 100vh;
+  padding: 40px 8%;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+header h1 {
+  font-size: 38px;
+  color: #5b55d9;
+  margin-bottom: 10px;
+}
+
+header p {
+  color: #777;
+  font-size: 16px;
+}
+
+main {
+  max-width: 900px;
+  margin: auto;
+}
+
+.note-form {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+  margin-bottom: 35px;
+}
+
+.note-form h2,
+.notes-section h2 {
+  margin-bottom: 20px;
+  font-size: 22px;
+}
+
+.note-form input,
+.note-form textarea,
+.search-input {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+  font-family: Arial, sans-serif;
+}
+
+.note-form textarea {
+  height: 120px;
+  resize: vertical;
+}
+
+.note-form input:focus,
+.note-form textarea:focus,
+.search-input:focus {
+  border-color: #5b55d9;
+}
+
+button {
+  background: #5b55d9;
+  color: white;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  margin-right: 8px;
+  margin-bottom: 5px;
+}
+
+button:hover {
+  background: #423cb5;
+}
+
+.cancel-btn {
+  background: #777;
+}
+
+.notes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+}
+
+.note-card {
+  background: white;
+  padding: 22px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  overflow-wrap: anywhere;
+}
+
+.note-card h3 {
+  color: #514bc5;
+  margin-bottom: 12px;
+}
+
+.note-card p {
+  color: #666;
+  line-height: 1.6;
+  margin-bottom: 20px;
+  white-space: pre-wrap;
+}
+
+.note-card button:last-child {
+  background: #e74c3c;
+}
+
+.note-card button:last-child:hover {
+  background: #c0392b;
+}
+
+.empty-message {
+  color: #888;
+  padding: 15px 0;
+}
+
+@media (max-width: 600px) {
+  .app {
+    padding: 25px 5%;
+  }
+
+  header h1 {
+    font-size: 30px;
+  }
+}
